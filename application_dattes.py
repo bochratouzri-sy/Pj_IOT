@@ -1,6 +1,12 @@
 """
 PROJET : tri intelligent des dattes par Deep Learning (YOLOv8n-cls)
-streamlit run projet_dattes.py       (PC)     lance l'application (best.pt dans le meme dossier)
+Categories : 1er choix, 2eme choix, 3eme choix, rejet  (+ "pas une datte" -> affichee comme rejet)
+
+UN SEUL FICHIER, 4 UTILISATIONS :
+  python projet_dattes.py fonds        (PC)     ajoute ~40 images de fond vide dans pas_une_datte (optionnel)
+  python projet_dattes.py preparer     (PC)     separe les images en train/val/test et cree dates_grading.zip
+  python projet_dattes.py entrainer    (Colab)  entraine le modele, l'evalue et cree best.pt
+  streamlit run projet_dattes.py       (PC)     lance l'application (best.pt dans le meme dossier)
 """
 import hashlib
 import random
